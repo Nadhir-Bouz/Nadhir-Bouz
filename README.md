@@ -1,6 +1,6 @@
 # Hi, I'm Nadhir Bouzgarrou 👋
 
-I'm a final-year Computer Science student (**Licence en Sciences de l'Informatique**) at **ISIM**, currently seeking a **PFE (End-of-Studies) Internship** in Software Engineering, Full-Stack Development, or Applied AI.
+I'm a final-year Computer Science student, currently seeking a **PFE (End-of-Studies) Internship** in Software Engineering, Full-Stack Development, or Applied AI.
 
 I focus on building practical software systems—ranging from local Retrieval-Augmented Generation (RAG) pipelines to web and mobile applications.
 
