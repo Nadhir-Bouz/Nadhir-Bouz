@@ -1,25 +1,29 @@
-# 👋 Hi, I'm Nadhir
+# Hi, I'm Nadhir Bouzgarrou 👋
 
-I'm a passionate CS student who enjoys solving problems using **C and Python**.
+I'm a final-year Computer Science student (**Licence en Sciences de l'Informatique**) at **ISIM**, currently seeking a **PFE (End-of-Studies) Internship** in Software Engineering, Full-Stack Development, or Applied AI.
 
-# C & Python Programmer | Debugging & Student Projects | Open to Collaboration | Building My Freelance Journey
+I focus on building practical software systems—ranging from local Retrieval-Augmented Generation (RAG) pipelines to web and mobile applications.
 
-I write simple, clean code and help students or beginners with:
-  - Small C or Python projects
-  - Debugging and fixing logic bugs
-  - Converting pseudocode to code (C/Python)
-  - Explaining how the code works step by step
+---
 
-I'm currently building beginner-friendly projects while sharpening my skills in problem-solving, systems programming, and scripting.
+### 🚀 Featured Projects
 
-# Tools I use 🔧 :
-- Code::Blocks
-- VS Code
-- Git & GitHub
-- Python 3 / IDLE / Jupyter Notebook
-- AI (for suggestions and debugging help)
+* **[Sovereign Enterprise RAG](https://github.com/Nadhir-Bouz/sovereign-enterprise-rag)** *(In Progress)* — An on-premise document intelligence assistant built with Python, LangChain, Qdrant, and local LLMs (Ollama) to query private enterprise data without external cloud dependencies.
+* **[Fitness & Nutrition Platform](https://github.com/Nadhir-Bouz/Fitness-and-Nutrition-Website)** — A full-stack web application featuring habit tracking and personalized workout/nutrition planning.
+* **Mobile Application** — *(Add link once pushed)* Android mobile application built with modern UI components and backend integration.
 
-# Contact me 📫 :
-- GitHub: [github.com/Nadhir-Bouz](https://github.com/Nadhir-Bouz)
-- Upwork: [](https://www.upwork.com/)
-- Email: bouzgarrou.nadhir@gmail.com
+---
+
+### 🛠️ Technical Stack
+
+* **Languages:** Python, Java, C, JavaScript, SQL
+* **AI & Data:** RAG Architectures, LangChain, Vector Databases (Qdrant), Ollama, Machine Learning Fundamentals
+* **Web & Mobile:** HTML/CSS/JS, Android Development (Java/XML), REST APIs
+* **Databases & Tools:** PostgreSQL, Oracle DB, Git, GitHub, Linux/Windows, VS Code
+
+---
+
+### 📫 Connect With Me
+
+* **LinkedIn:** [linkedin.com/in/nadhir-bouzgarrou](https://www.linkedin.com/in/nadhir-bouzgarrou)
+* **Email:** bouzgarrou.nadhir@gmail.com
