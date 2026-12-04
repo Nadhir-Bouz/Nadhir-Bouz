@@ -10,7 +10,7 @@ I focus on building practical software systems ranging from local Retrieval-Augm
 
 * **[Sovereign Enterprise RAG](https://github.com/Nadhir-Bouz/sovereign-enterprise-rag)** *(In Progress)* — An on-premise document intelligence assistant built with Python, LangChain, Qdrant, and local LLMs (Ollama) to query private enterprise data without external cloud dependencies.
 * **[Fitness & Nutrition Platform](https://github.com/Nadhir-Bouz/Fitness-and-Nutrition-Website)** — A full-stack web application featuring habit tracking and personalized workout/nutrition planning.
-* **Mobile Application** — Android mobile application built with modern UI components and backend integration.
+* **[Volta](https://github.com/CarthageEmpire/volta)** — A full-stack Tunisia transit and ride-sharing mobile application built with React, TypeScript, and Firebase, supporting live metro/bus lines, *louage* bookings, QR tickets, and driver verification.
 
 ---
 
