@@ -16,7 +16,7 @@ I focus on building practical software systems ranging from local Retrieval-Augm
 
 ### 🛠️ Technologies I Work With
 
-* **Languages:** Python, Java, C, JavaScript, SQL
+* **Languages:** Python, Java, C, SQL
 * **AI & Data:** RAG Architectures, LangChain, Vector Databases (Qdrant), Ollama, Machine Learning Fundamentals
 * **Web & Mobile:** HTML/CSS/JS, Android Development (Java/XML), REST APIs
 * **Databases & Tools:** PostgreSQL, Oracle DB, Git, GitHub, Linux/Windows, VS Code
